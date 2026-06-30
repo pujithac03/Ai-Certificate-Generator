@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Certificate Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🏆 AI Certificate Generator</h1>
+
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <input type="text" id="course" placeholder="Enter Course">
+
+    <input type="date" id="date">
+
+    <button onclick="generateCertificate()">Generate Certificate</button>
+    
+    <button onclick="downloadPDF()">Downloadpdf</button>
+
+    <button onclick="window.print()">print</button>
+
+    <div id="certificate">
+
+        <h2>CERTIFICATE OF COMPLETION</h2>
+
+        <p>This Certificate is Proudly Presented To</p>
+
+        <h3 id="studentName"></h3>
+
+        <p>For Successfully Completing</p>
+
+        <h3 id="courseName"></h3>
+
+        <p id="certificateDate"></p>
+
+        <p id="certificateId"></p>
+
+        <p class="congrats">
+            Congratulations! We are proud of your achievement.
+        </p>
+
+        <div class="signatures">
+
+             <div class="sign">
+             <hr>
+             <p>Instructor</p>
+        </div>
+       
+        <div class="sign">
+             <hr>
+             <p>Director</p>
+        </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
